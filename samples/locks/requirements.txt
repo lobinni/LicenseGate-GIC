@@ -1,0 +1,9 @@
+# Raw requirements.txt — names and constraints only; the licence identifier
+# comes from the package index metadata, mapped in SPDX_BY_PACKAGE.
+requests==2.31.0
+numpy==1.26.4
+django>=5.0,<6.0
+yt-dlp==2024.4.9
+fontawesomefree==6.5.2
+matplotlib==3.8.4
+scrapy==2.11.1

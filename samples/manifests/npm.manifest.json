@@ -1,0 +1,43 @@
+{
+  "source": "package-lock.json",
+  "ecosystem": "npm",
+  "generated": "2026-02-11",
+  "dependencies": [
+    {
+      "name": "react",
+      "version": "18.3.1",
+      "license_url": "https://opensource.org/license/mit",
+      "declared_spdx": "MIT"
+    },
+    {
+      "name": "lodash",
+      "version": "4.17.21",
+      "license_url": "https://opensource.org/license/mit",
+      "declared_spdx": "MIT"
+    },
+    {
+      "name": "chart.js",
+      "version": "4.4.1",
+      "license_url": "https://opensource.org/license/mit",
+      "declared_spdx": "MIT"
+    },
+    {
+      "name": "sqlite3",
+      "version": "5.1.7",
+      "license_url": "https://opensource.org/license/bsd-3-clause",
+      "declared_spdx": "BSD-3-Clause"
+    },
+    {
+      "name": "@fortawesome/fontawesome-free",
+      "version": "6.5.2",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+      "declared_spdx": "CC-BY-4.0"
+    },
+    {
+      "name": "ffmpeg-static",
+      "version": "5.2.0",
+      "license_url": "https://www.gnu.org/licenses/gpl-3.0.txt",
+      "declared_spdx": "GPL-3.0-only"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "composer.lock",
+  "ecosystem": "php/composer",
+  "generated": "2026-02-11",
+  "dependencies": [
+    {
+      "name": "psr/log",
+      "version": "3.0.0",
+      "license_url": "https://opensource.org/license/mit",
+      "declared_spdx": "MIT"
+    },
+    {
+      "name": "monolog/monolog",
+      "version": "3.5.1",
+      "license_url": "https://opensource.org/license/mit",
+      "declared_spdx": "MIT"
+    },
+    {
+      "name": "guzzlehttp/guzzle",
+      "version": "7.8.1",
+      "license_url": "https://opensource.org/license/mit",
+      "declared_spdx": "MIT"
+    },
+    {
+      "name": "tecnickcom/tcpdf",
+      "version": "6.7.5",
+      "license_url": "https://www.gnu.org/licenses/lgpl-3.0.txt",
+      "declared_spdx": "LGPL-3.0-only"
+    },
+    {
+      "name": "elasticsearch/elasticsearch",
+      "version": "8.13.0",
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "declared_spdx": "Apache-2.0"
+    },
+    {
+      "name": "acme/eval-sdk",
+      "version": "3.0.0",
+      "license_url": "https://cdn.acme.test/evaluation-license-v3.txt",
+      "declared_spdx": "LicenseRef-ACME-Eval"
+    }
+  ]
+}
